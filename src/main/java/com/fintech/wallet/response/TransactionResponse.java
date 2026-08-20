@@ -1,0 +1,18 @@
+package com.fintech.wallet.response;
+
+import com.fintech.wallet.util.TransactionType;
+import lombok.Builder;
+import lombok.Data;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+@Data
+@Builder
+public class TransactionResponse {
+    private Long transactionId;
+    private Long sourceWalletId;
+    private Long targetWalletId;
+    private BigDecimal amount;
+    private TransactionType type;
+    private LocalDateTime timestamp;
+}
